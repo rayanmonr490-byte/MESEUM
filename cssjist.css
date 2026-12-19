@@ -1,0 +1,11 @@
+.background{
+    position: absolute;
+    width: 300%;
+    height: 300vh;
+}
+.background img{
+    width: 300%;
+    height: 300%;
+    object-fit: fill;
+    display: block;
+}

@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* تصویر پس زمینه */
+
+.long-image {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+.long-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* قسمت اسکرول */
+
+.scroll-area {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 50px 0;
+}
+
+/* هر باکس */
+
+.gallery-item {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 20px;
+}
+
+/* تصاویر */
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.box-status,
+.box-medusa,
+.box-clasic,
+.box {
+    width: 66%;
+    border-radius: 60px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.box-status:hover,
+.box-medusa:hover,
+.box-clasic:hover,
+.box:hover {
+    box-shadow: 0 0 100px rgba(247,220,153,0.5);
+}
+
+/* عنوان ها */
+
+.titr,
+.titr-medusa,
+.titr-clasic {
+    text-align: center;
+    color: #f6e4d2;
+}
+
+.titr h1 {
+    position: absolute;
+    text-align: left;
+    font-size: 66px;
+    top: 30%;
+    right: 24%;
+}
+
+.titr h3 {
+    font-size: 17px;
+    position: absolute;
+    text-align: left;
+    top: 70%;
+    right: 30%;
+}
+
+.titr-medusa h1 {
+    position: absolute;
+    font-size: 76px;
+    right: 30%;
+    top: 140%;
+    text-align: left;
+}
+
+.titr-medusa h3 {
+    position: absolute;
+    font-size: 22px;
+    right: 30%;
+    top: 165%;
+    text-align: left;}
+
+.titr-clasic h1 {
+    position: absolute;
+    font-size: 60px;
+    top: 231%;
+    right: 28%;
+    text-align: left;
+}
+
+.titr-clasic h3 {
+    position: absolute;
+    font-size: 22px;
+    top: 260%;
+    right: 30%;
+    text-align: left;
+}
+.titr-Marcus h1{
+    position: absolute;
+    font-size: 60px;
+    top: 330%;
+    right: 33%;
+    text-align: left;
+    color: #f6e4d2;
+}
+.titr-Marcus h3{
+    position: absolute;
+    font-size: 22px;
+    top: 363%;
+    right: 24%;
+    text-align: left;
+    color: #f6e4d2;
+}
+.small-text{
+        position:absolute;
+        top:80px;
+        left: 300px;
+        display: flex;
+        gap: 60px;
+    }
+    .small-text a{
+        color: #d6c9af;
+        font-size: 20px;
+
+        
+    }
